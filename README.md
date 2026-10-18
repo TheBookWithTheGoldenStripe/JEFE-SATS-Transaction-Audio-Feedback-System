@@ -175,3 +175,11 @@ License
 Audio snippet must be licensed for global playback.
 
 Code: MIT License (or your choice).
+
+---
+
+### Support the work
+
+If this system lands for you — the tip jar sits underneath:
+
+**[Tip Jar](https://www.paypal.com/ncp/payment/JQZ4Y8PMN2698)**
